@@ -1,0 +1,55 @@
+@font-face {
+    font-family: counter;
+    src: url("fonts/CursedTimerUlil-Aznm.ttf");
+}
+body{
+    background-image: url("background.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 400px;
+    width: auto;
+}
+.body{
+    display: flex;
+    justify-content: space-around;
+}
+.team1{
+    text-align: center;
+}
+.team2{
+    text-align: center;
+}
+#score1,#score2{
+    display: flex;
+    background-color: rgb(0, 0, 0);
+    color: red;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+    font-family: counter;
+    border-radius: 10px;
+    text-shadow: 0px 0px 10px rgb(204, 54, 0);
+}
+button{
+    background-color: rgb(255, 0, 0);
+    border: none;
+    padding: 10px;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 5px;
+}
+.new{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+    text-align: center;
+    background-color: rgb(23, 192, 65);
+}
+h1{
+    font-size: 40px;
+    text-transform: capitalize;
+    color: rgb(255, 215, 15);
+    text-shadow: 0 0 5px black;
+    font-family: Arial, Helvetica, sans-serif;
+}
